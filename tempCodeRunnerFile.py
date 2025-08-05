@@ -1,0 +1,1 @@
+detector = HandDetector(detectionCon=0.8, maxHands=2)
